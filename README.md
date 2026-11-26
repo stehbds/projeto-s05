@@ -26,7 +26,7 @@ Abra `index.html` com o Live Server no Visual Studio Code. Não é necessário i
 
 ## Demonstração
 
-O link público será incluído após a publicação no GitHub Pages.
+Link: https://stehbds.github.io/projeto-s05/
 
 Os programas, universidades, custos e prazos são fictícios. A aplicação utiliza armazenamento local e simula lembretes dentro da interface; não envia notificações externas.
 
